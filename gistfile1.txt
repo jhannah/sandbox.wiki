@@ -1,1 +1,7 @@
 git clone git@github.com:jhannah/sandbox.wiki.git
+cd sandbox.wiki
+git clone git@gist.github.com:b15e18756df89002ce42.git gist
+git remote add gist gist
+git pull gist master
+git remote rm gist
+rm -rf gist
